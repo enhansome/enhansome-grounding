@@ -510,7 +510,7 @@
                 "open_issues": 31,
                 "owner": "karpathy",
                 "repo": "neuraltalk",
-                "stars": 5515,
+                "stars": 5514,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:08:08.293Z"
@@ -1705,7 +1705,7 @@
                 "open_issues": 0,
                 "owner": "MCG-NJU",
                 "repo": "VideoJev",
-                "stars": 321,
+                "stars": 322,
                 "topics": []
               },
               "first_seen": "2026-10-17T04:55:42.916Z"
@@ -2122,7 +2122,7 @@
                 "open_issues": 13,
                 "owner": "daveredrum",
                 "repo": "ScanRefer",
-                "stars": 306,
+                "stars": 307,
                 "topics": [
                   "3d",
                   "computer-vision",
@@ -2300,7 +2300,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:54:23.865Z",
+    "last_updated": "2026-11-30T08:56:05.411Z",
     "original_repository_info": {
       "archived": false,
       "description": "awesome grounding: A curated list of research papers in visual grounding",
